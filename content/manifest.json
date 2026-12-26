@@ -2,6 +2,14 @@
   "site": "搞钱实操",
   "posts": [
     {
+      "slug": "xianyu-ai-custom-dev",
+      "title": "闲鱼用AI接程序定制单",
+      "date": "2026-12-26",
+      "score": 60,
+      "path": "content/posts/xianyu-ai-custom-dev.md",
+      "summary": "不会写代码也能在闲鱼接程序定制，用小单攒评价，大单靠演示和分档报价成交"
+    },
+    {
       "slug": "xhs-ai-audio-study-kits",
       "title": "小红书卖AI磨耳朵伴学包",
       "date": "2026-12-25",
