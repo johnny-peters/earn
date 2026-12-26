@@ -2,6 +2,14 @@
   "site": "搞钱实操",
   "posts": [
     {
+      "slug": "alipay-skillpay-sell-skill",
+      "title": "把AI Skill挂支付宝卖",
+      "date": "2026-12-26",
+      "score": 62,
+      "path": "content/posts/alipay-skillpay-sell-skill.md",
+      "summary": "把已经跑通的 AI Skill 上架支付宝 SkillPay，用买断或订阅收款"
+    },
+    {
       "slug": "xianyu-ai-custom-dev",
       "title": "闲鱼用AI接程序定制单",
       "date": "2026-12-26",
