@@ -1,4 +1,29 @@
 {
   "site": "搞钱实操",
-  "posts": []
+  "posts": [
+    {
+      "slug": "xhs-ai-audio-study-kits",
+      "title": "小红书卖AI磨耳朵伴学包",
+      "date": "2026-12-25",
+      "score": 58,
+      "path": "content/posts/xhs-ai-audio-study-kits.md",
+      "summary": "把静态资料做成听练结合的磨耳朵伴学包"
+    },
+    {
+      "slug": "xhs-ai-fun-tests",
+      "title": "小红书卖AI趣味测试",
+      "date": "2026-12-25",
+      "score": 61,
+      "path": "content/posts/xhs-ai-fun-tests.md",
+      "summary": "用开源 Skill 做出测试页并上架小红书"
+    },
+    {
+      "slug": "x-original-tutorial-rewards",
+      "title": "AI辅助写X原创教程赚奖励",
+      "date": "2026-12-25",
+      "score": 60,
+      "path": "content/posts/x-original-tutorial-rewards.md",
+      "summary": "用原创教程积累合格曝光，达标后申请奖励"
+    }
+  ]
 }

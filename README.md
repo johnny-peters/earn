@@ -35,7 +35,9 @@ python -m http.server 4173
 
 例如本地预览：`http://127.0.0.1:4173/#/p/xianyu-ai-custom`。
 
-推特里的链接需要公开网址。本目录部署上网之前，本地地址别人打不开。
+公开站点：https://earn.btc-reborn.com/
+
+单篇链接示例：https://earn.btc-reborn.com/#/p/xhs-ai-audio-study-kits
 
 ## 目录
 
