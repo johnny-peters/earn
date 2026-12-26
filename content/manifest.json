@@ -2,6 +2,14 @@
   "site": "搞钱实操",
   "posts": [
     {
+      "slug": "youtube-ai-faceless-explainer",
+      "title": "AI无人出镜YouTube解说号",
+      "date": "2026-12-26",
+      "score": 57,
+      "path": "content/posts/youtube-ai-faceless-explainer.md",
+      "summary": "不出镜、不用自己的声音，用 Claude Code、AI 配音和 Remotion 做窄题材解说，靠长视频攒订阅和观看时长"
+    },
+    {
       "slug": "alipay-skillpay-sell-skill",
       "title": "把AI Skill挂支付宝卖",
       "date": "2026-12-26",
