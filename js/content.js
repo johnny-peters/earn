@@ -50,22 +50,24 @@
     var cleanPath = String(relPath || '').replace(/^\/+/, '');
     if (textCache.has(cleanPath)) return textCache.get(cleanPath);
 
-    var cached = readSessionCache(cleanPath);
-    if (cached !== null) {
-      textCache.set(cleanPath, cached);
-      if (sourceMode === 'loading') sourceMode = 'local';
-      return cached;
-    }
-
     var cfg = window.EARN.config;
     var text = null;
     try {
       text = await tryFetchText(cfg.toLocalUrl(cleanPath), cfg.localTimeoutMs, 'no-cache');
       sourceMode = 'local';
     } catch (localErr) {
-      if (!cfg.remoteEnabled) throw localErr;
-      text = await tryFetchText(cfg.toRemoteUrl(cleanPath), cfg.remoteTimeoutMs, 'no-cache');
-      sourceMode = 'github';
+      if (cfg.remoteEnabled) {
+        try {
+          text = await tryFetchText(cfg.toRemoteUrl(cleanPath), cfg.remoteTimeoutMs, 'no-cache');
+          sourceMode = 'github';
+        } catch (remoteErr) {
+          text = readSessionCache(cleanPath);
+          if (text === null) throw remoteErr;
+        }
+      } else {
+        text = readSessionCache(cleanPath);
+        if (text === null) throw localErr;
+      }
     }
 
     textCache.set(cleanPath, text);

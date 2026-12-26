@@ -37,6 +37,7 @@
 
   function showEmpty(message) {
     document.body.classList.remove('reading');
+    document.body.classList.toggle('missing', Boolean(message));
     articleEl.hidden = true;
     emptyEl.hidden = false;
     if (message) {
@@ -45,6 +46,7 @@
   }
 
   async function showPost(post) {
+    document.body.classList.remove('missing');
     document.body.classList.add('reading');
     emptyEl.hidden = true;
     articleEl.hidden = false;
@@ -74,6 +76,7 @@
 
   async function route() {
     var slug = slugFromHash();
+    window.scrollTo(0, 0);
     renderList(slug);
     if (!posts.length) {
       showEmpty();
@@ -83,6 +86,7 @@
     if (!slug) {
       if (window.matchMedia('(max-width: 800px)').matches) {
         document.body.classList.remove('reading');
+        document.body.classList.remove('missing');
         articleEl.hidden = true;
         emptyEl.hidden = false;
         emptyEl.innerHTML = '<h2>选一篇实操详情</h2><p>从列表打开，或使用帖子末尾的链接直接进入对应文章。</p>';

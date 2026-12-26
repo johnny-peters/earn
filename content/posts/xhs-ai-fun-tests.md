@@ -28,7 +28,7 @@ tags:
 
 ## 实操步骤
 
-1. 安装 Skill。可以在 AI 工具里发送：“请帮我把这个 GitHub 仓库安装到你的 skills 目录，安装完成后告诉我怎么调用：https://github.com/liiyuuuing/xhs-test-studio”。也可以从[发布页](https://github.com/liiyuuuing/xhs-test-studio/releases)下载压缩包再导入。
+1. 安装 Skill。可以在 AI 工具里发送：“请帮我把这个 GitHub 仓库安装到你的 skills 目录，安装完成后告诉我怎么调用：<https://github.com/liiyuuuing/xhs-test-studio>”。也可以从[发布页](https://github.com/liiyuuuing/xhs-test-studio/releases)下载压缩包再导入。
 2. 定选题。先定死“给谁测、测什么、答完给什么结果”，再反推维度、原创情境题和计分。对标图只参考题材、交互和信息层级，题库、计分和视觉要原创。
 3. 让 Skill 一次出齐上架文件。作者演示的指令大意是：做一套指定主题的测试，并同时生成手机测试网页、结果海报、三张 3:4 商品主图和自动发货话术。作者说原来要一两天，现在大约 15 分钟出齐。成品通常是：
    - `index.html`：手机测试网页，含答题、算分和 1080×1440 结果海报。

@@ -182,11 +182,27 @@ a:hover { text-decoration: underline; }
 
 .error { color: #8b2626; }
 
+.mobile-back { display: none; }
+
 @media (max-width: 800px) {
   .layout { grid-template-columns: 1fr; padding: 14px 12px 36px; }
   .sidebar { position: static; }
-  .reader { padding: 20px 16px 28px; }
+  .reader { padding: 16px 16px 28px; }
   .brand-sub { display: none; }
   body.reading .sidebar { display: none; }
-  body:not(.reading) .reader { display: none; }
+  body:not(.reading):not(.missing) .reader { display: none; }
+  body.missing .sidebar { display: none; }
+  body.reading .mobile-back,
+  body.missing .mobile-back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin: 0 0 8px;
+    padding: 0 2px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .post-link { min-height: 48px; padding: 12px 10px; }
+  .markdown-body a { overflow-wrap: anywhere; }
 }
