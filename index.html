@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>搞钱实操</title>
+  <meta name="description" content="AI 搞钱帖子的实操详情。每篇对应一条帖子，按步骤写清怎么准备、怎么做、怎么接到第一笔钱。" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#/" class="brand" id="brand-link">
+        <img class="brand-icon" src="favicon.svg" alt="" width="24" height="24" />
+        <span class="brand-mark">搞钱实操</span>
+        <span class="brand-sub">帖子里的完整做法</span>
+      </a>
+      <span id="source-badge" class="source-badge">正在加载内容…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="实操列表">
+      <div class="sidebar-head">
+        <h1>实操详情</h1>
+        <p id="post-count">加载中…</p>
+      </div>
+      <nav id="post-list" class="post-list"></nav>
+    </aside>
+
+    <section class="reader" id="reader" aria-live="polite">
+      <div id="reader-empty" class="empty">
+        <h2>还没有实操详情</h2>
+        <p>之后每发一条搞钱帖之前，会先把这篇的实操详情放到这里。帖子末尾的链接会直接打开对应那一篇。</p>
+      </div>
+      <article id="article" class="markdown-body" hidden></article>
+    </section>
+  </main>
+
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/purify.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
