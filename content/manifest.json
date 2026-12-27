@@ -2,6 +2,78 @@
   "site": "搞钱实操",
   "posts": [
     {
+      "slug": "wechat-ai-science-brand-deals",
+      "title": "公众号AI科普接品牌商单",
+      "date": "2026-12-27",
+      "score": 59,
+      "path": "content/posts/wechat-ai-science-brand-deals.md",
+      "summary": "选自己懂的 AI 方向，把内容写给普通人看，用深度稿和热点稿稳定更新，靠爆文和专业测评进入品牌方视野，再接公众号商单"
+    },
+    {
+      "slug": "xhs-ai-mini-program-membership",
+      "title": "用AI做小程序在小红书卖会员",
+      "date": "2026-12-27",
+      "score": 60,
+      "path": "content/posts/xhs-ai-mini-program-membership.md",
+      "summary": "把已有的资料类产品改成能答题、整理错题的微信小程序，用 AI 开发，在小红书开店卖兑换码，靠会员费变现"
+    },
+    {
+      "slug": "xhs-ai-history-selfie-sponsorships",
+      "title": "小红书AI历史自拍视频接商单",
+      "date": "2026-12-27",
+      "score": 58,
+      "path": "content/posts/xhs-ai-history-selfie-sponsorships.md",
+      "summary": "复刻第一人称历史人物自拍短片，多工具分工锁定人物和画面一致性，在小红书积累播放后通过蒲公英接品牌植入商单"
+    },
+    {
+      "slug": "ai-custom-video-orders",
+      "title": "AI定制视频接单",
+      "date": "2026-12-27",
+      "score": 57,
+      "path": "content/posts/ai-custom-video-orders.md",
+      "summary": "按单个客户的需求制作 AI 视频并按分钟收费，先从转手单积累交付经验，再按客户类型报价，控制接单量和改稿时间"
+    },
+    {
+      "slug": "channels-ai-drama-commerce",
+      "title": "视频号AI剧情带货",
+      "date": "2026-12-27",
+      "score": 56,
+      "path": "content/posts/channels-ai-drama-commerce.md",
+      "summary": "在视频号用 AI 生成剧情短视频带货，先跟已经验证的商品，保留对标脚本前 30 秒的留人结构，再用 Codex 工作流处理重复制作"
+    },
+    {
+      "slug": "logistics-ai-quote-review-tool",
+      "title": "给物流投标做AI报价复核工具",
+      "date": "2026-12-27",
+      "score": 56,
+      "path": "content/posts/logistics-ai-quote-review-tool.md",
+      "summary": "不懂代码的物流老板先用 AI 给自家做查价和对账工具，再向合同物流团队要历史报价单做小样，交付投标报价复核工具"
+    },
+    {
+      "slug": "ai-ppt-editable-freelance",
+      "title": "AI接单做可编辑PPT",
+      "date": "2026-12-27",
+      "score": 55,
+      "path": "content/posts/ai-ppt-editable-freelance.md",
+      "summary": "在电商平台找卖 PPT 服务的店铺当写手，用 AI 先出缩略图和几页样稿，客户确认后再做整套，交付能逐项修改的可编辑 PPT"
+    },
+    {
+      "slug": "clothing-store-ai-tryon",
+      "title": "给服装店做AI换装工作台",
+      "date": "2026-12-27",
+      "score": 53,
+      "path": "content/posts/clothing-store-ai-tryon.md",
+      "summary": "从朋友介绍的线下服装店入手，先用手机生成两张换装测试图促成合作，再做商品卡确认、固定母图和局部返修的换装工作台"
+    },
+    {
+      "slug": "douyin-ai-video-brand-deal",
+      "title": "抖音AI视频接品牌商单",
+      "date": "2026-12-27",
+      "score": 52,
+      "path": "content/posts/douyin-ai-video-brand-deal.md",
+      "summary": "在抖音持续做 AI 视频，把账号当成作品集，接到品牌商单后先锁定脚本、人物和产品细节，再批量生成，并提前约定修改边界"
+    },
+    {
       "slug": "wechat-ai-layout-tool",
       "title": "用AI做公众号排版工具卖",
       "date": "2026-12-26",
