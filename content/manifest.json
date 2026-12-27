@@ -2,6 +2,102 @@
   "site": "搞钱实操",
   "posts": [
     {
+      "slug": "clothing-store-ai-mixcut-agent",
+      "title": "给服装店现场搭混剪智能体",
+      "date": "2026-12-28",
+      "score": 53,
+      "path": "content/posts/clothing-store-ai-mixcut-agent.md",
+      "summary": "通过公开分享 AI 实操吸引门店老板，到店用老板自己的电脑和素材搭好混剪智能体，现场跑通第一条成片，并顺手交付门店专属歌曲"
+    },
+    {
+      "slug": "wechat-ai-paid-consulting",
+      "title": "朋友圈卖AI一对一咨询",
+      "date": "2026-12-28",
+      "score": 57,
+      "path": "content/posts/wechat-ai-paid-consulting.md",
+      "summary": "在朋友圈持续记录自己的 AI 实践，把别人反复来问的问题变成付费咨询，先用 99 元测试，再调整到 198 元，用微信加 AI 辅助完成交付"
+    },
+    {
+      "slug": "ai-resume-writing-service",
+      "title": "AI简历代写接单",
+      "date": "2026-12-28",
+      "score": 60,
+      "path": "content/posts/ai-resume-writing-service.md",
+      "summary": "在闲鱼和小红书获客，承接 AI 辅助的简历代写，用诊断清单、固定话术和固定交付标准把咨询、报价和交付做成流程"
+    },
+    {
+      "slug": "xhs-ai-workbench-custom-orders",
+      "title": "小红书接AI工作台定制单",
+      "date": "2026-12-28",
+      "score": 58,
+      "path": "content/posts/xhs-ai-workbench-custom-orders.md",
+      "summary": "不会写代码的人在小红书用具体业务场景吸引咨询，筛出有真实业务的客户，把功能名称还原成业务流程，再和技术伙伴分工交付 AI 工作台"
+    },
+    {
+      "slug": "ai-manga-workbench-custom-order",
+      "title": "定制AI漫剧制作工作台",
+      "date": "2026-12-28",
+      "score": 54,
+      "path": "content/posts/ai-manga-workbench-custom-order.md",
+      "summary": "先在朋友圈和熟人面前展示自己做出的东西，进入客户真实工作流程后重新界定需求，用界面原型确认方向，交付可安装、可维护的 AI 漫剧桌面工作台"
+    },
+    {
+      "slug": "geo-ai-visibility-service",
+      "title": "给企业做GEO获客服务",
+      "date": "2026-12-28",
+      "score": 61,
+      "path": "content/posts/geo-ai-visibility-service.md",
+      "summary": "面向细分领域的中大型企业，提供让品牌更容易被 AI 搜索和助手推荐的 GEO 服务，用深度长文和线下沙龙建立信任，按教企业做、帮企业做、进企业一起做三档交付"
+    },
+    {
+      "slug": "xhs-ai-tutorial-video-sponsor",
+      "title": "小红书AI教程视频接商单",
+      "date": "2026-12-28",
+      "score": 56,
+      "path": "content/posts/xhs-ai-tutorial-video-sponsor.md",
+      "summary": "先用关键词数据验证普通人想学什么，再把选题、拆解和制作交给 AI，只保留看成片和发布两个节点，用面向零基础的教程视频积累收藏和涨粉，等待品牌商单"
+    },
+    {
+      "slug": "xhs-ai-notes-cpe-promotion",
+      "title": "小红书AI图文接互动推广",
+      "date": "2026-12-28",
+      "score": 52,
+      "path": "content/posts/xhs-ai-notes-cpe-promotion.md",
+      "summary": "不露脸做小红书 AI 图文垂直号，上架低价 Skill 商品并在笔记里挂售卖链接，承接大厂按互动量结算的推广合作"
+    },
+    {
+      "slug": "emotion-ai-video-monetization",
+      "title": "情感类AI视频接平台变现",
+      "date": "2026-12-28",
+      "score": 55,
+      "path": "content/posts/emotion-ai-video-monetization.md",
+      "summary": "在抖音、小红书做情感故事类 AI 视频，按低粉爆款找选题，围绕情绪组织故事，修正画幅和情绪表达，视频爆了以后承接平台的话题活动、广告分成和商单"
+    },
+    {
+      "slug": "xhs-ai-perler-bead-patterns",
+      "title": "小红书卖AI拼豆图纸",
+      "date": "2026-12-28",
+      "score": 54,
+      "path": "content/posts/xhs-ai-perler-bead-patterns.md",
+      "summary": "用 AI 辅助制作拼豆图纸，在小红书挂个人售卖链接出售，重点检查图纸既好看又真的能照着拼，并保留人工判断和文件归档"
+    },
+    {
+      "slug": "wechat-sticker-ai-workflow",
+      "title": "公众号贴图AI流程赚流量主",
+      "date": "2026-12-28",
+      "score": 52,
+      "path": "content/posts/wechat-sticker-ai-workflow.md",
+      "summary": "做不需要拍视频的公众号贴图，固定赛道和对标方法，用 Skill、选题机器人和 AI Agent 处理选题、初稿和草稿整理，人工审核后持续发布，靠流量主获得收入"
+    },
+    {
+      "slug": "enterprise-ai-training-product",
+      "title": "把AI工作流做成企业培训",
+      "date": "2026-12-28",
+      "score": 57,
+      "path": "content/posts/enterprise-ai-training-product.md",
+      "summary": "先把自己的 AI 工作流跑通并持续公开实践，在已有社群里用训练营验证教学交付，再通过老客户关系承接按场收费的企业 AI 培训"
+    },
+    {
       "slug": "wechat-ai-science-brand-deals",
       "title": "公众号AI科普接品牌商单",
       "date": "2026-12-27",
